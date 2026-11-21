@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fefdfa">
+  <meta name="description" content="奇思妙想实验室。写代码、画动画、拆开小东西，收藏每一次跑偏的灵感。">
+  <title>奇思妙想实验室 · shalr's little laboratory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M18 6Q22 16 32 21Q22 25 18 37Q14 26 4 21Q13 17 18 6Z' fill='none' stroke='%23547560' stroke-width='2'/%3E%3Ccircle cx='32' cy='5' r='3.5' fill='%23df8d71'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="bookends.css">
+  <link rel="stylesheet" href="middle.css">
+  <link rel="stylesheet" href="line-sidebar.css">
+  <script defer src="site.js"></script>
+  <script defer src="flowing-menu.js"></script>
+  <script defer src="line-sidebar.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="lab-mark" viewBox="110 6 36 39">
+      <path fill="#52725a" fill-rule="evenodd" d="M127.71 15.35c3.27 6.36 7.02 9.14 11.56 11.14-4.33 2.37-7.87 6.32-11.21 12.44-3.05-6.2-6.94-10.42-11.79-12.75 4.46-2.6 8.07-6.02 11.44-10.83Zm.25-3.37c-3.88 6.2-8.34 11.06-15.77 14.44 7.02 1.91 12.13 7.35 15.77 16.35 4.29-8.92 8.91-14.2 15.68-16.35-6.69-2.39-11.47-4.61-15.68-14.44Z"/>
+      <circle cx="140.08" cy="11.12" r="3.56" fill="#df896f"/>
+      <circle cx="117.07" cy="37.88" r="2.21" fill="#9fb49b"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-brand">
+        <button type="button" class="menu-button" id="open-map" aria-label="打开花园漫游菜单" aria-controls="garden-map" aria-expanded="false" aria-haspopup="dialog"><i aria-hidden="true"></i></button>
+        <a href="#home" class="brand-link" aria-label="奇思妙想实验室首页">
+          <svg aria-hidden="true"><use href="#lab-mark"/></svg>
+          <span>奇思妙想实验室<small lang="en">shalr's little laboratory</small></span>
+        </a>
+      </div>
+      <nav class="top-links" aria-label="章节导航">
+        <a href="#doors">两个出口</a>
+        <a href="#about">关于这里</a>
+        <a href="#experiments">实验记录</a>
+        <a href="#open">开放理念</a>
+      </nav>
+      <div class="location">
+        <span class="location-label">当前位于<small lang="en">this’s the</small></span>
+        <span id="location-name"><span class="location-reading">朝露花庭</span></span>
+        <small id="location-caption"><span class="location-reading">清晨的第一缕阳光落进花园</span></small>
+      </div>
+    </div>
+  </header>
+  <dialog id="garden-map" aria-labelledby="map-title">
+    <div class="map-brand">
+      <button type="button" class="menu-button" id="close-map" aria-label="关闭花园漫游菜单"><i aria-hidden="true"></i></button>
+      <a href="#home" class="brand-link" aria-label="奇思妙想实验室首页">
+        <svg aria-hidden="true"><use href="#lab-mark"/></svg>
+        <span>奇思妙想实验室<small lang="en">shalr's little laboratory</small></span>
+      </a>
+    </div>
+    <div class="map-prelayer" aria-hidden="true"></div>
+    <div class="map-prelayer" aria-hidden="true"></div>
+    <div class="map-panel">
+      <div class="map-sheet">
+        <div class="map-art" aria-hidden="true">
+          <img class="map-sprout" src="assets/log-art.svg" alt="">
+          <img class="map-orbit" src="assets/end-orbit.svg" alt="">
+          <img class="map-plane" src="assets/end-plane.svg" alt="">
+          <span class="map-ruler">A LITTLE GARDEN MAP</span>
+          <span class="map-signature">SHALR_JRSH</span>
+        </div>
+        <nav class="map-links line-sidebar" aria-labelledby="map-title">
+          <h2 id="map-title">花园漫游</h2>
+          <ul class="garden-lines">
+            <li><a href="#home"><span>朝露花庭</span></a></li>
+            <li><a href="#doors"><span>月影双径</span></a></li>
+            <li><a href="#about"><span>雾隐苔径</span></a></li>
+            <li><a href="#experiments"><span>萤火苗圃</span></a></li>
+            <li><a href="#open"><span>无篱花野</span></a></li>
+          </ul>
+        </nav>
+        <div class="map-exits">
+          <a href="https://opus.shalr.asia/" target="_blank" rel="noopener">
+            <strong lang="en">opus.</strong> <small lang="en">01 / THE THINGS WE MADE</small>
+            <span>认真创造的作品，在这里闪闪发光</span>
+          </a>
+          <a href="https://error.shalr.asia/" target="_blank" rel="noopener">
+            <strong lang="en">error.</strong> <small lang="en">02 / THE THINGS THAT WENT WRONG</small>
+            <span>本不该出错的事，偏偏很有收藏价值</span>
+          </a>
+        </div>
+        <div class="map-note">
+          <strong>好奇心不打烊</strong><b>但偶尔也需要吃块蛋糕。</b>
+          <small lang="en">Made with curiosity · © 2026</small>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <main id="main" tabindex="-1">
+    <section id="home" tabindex="-1" data-garden="朝露花庭" data-caption="清晨的第一缕阳光落进花园" class="chapter chapter-home" aria-labelledby="home-title">
+      <div class="sheet">
+        <div class="hero-copy">
+          <p class="hero-kicker" lang="en">Independent little lab · Open to curiosity</p>
+          <h1 id="home-title" class="hero-title">把奇怪的想法<strong>认真地玩下去<span>.</span></strong></h1>
+          <div class="hero-introduction">
+            <p>没有标准答案的实验室。</p>
+            <p>写代码、画动画、拆开小东西，<br>收藏每一次跑偏的灵感。</p>
+          </div>
+          <div class="hero-actions">
+            <a class="garden-button" href="#experiments">看看正在折腾什么<span aria-hidden="true">↗</span></a>
+            <a class="hero-secondary" href="#about">先认识一下<span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note"><span aria-hidden="true">✳</span>不保证每次成功，但保证每次都很有意思。</p>
+        </div>
+        <figure class="hero-figure">
+          <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="assets/hero-art.svg#motion">
+            <img src="assets/hero-art.svg" width="557" height="406" alt="">
+          </picture>
+          <figcaption lang="en">Unfinished idea</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="doors" tabindex="-1" data-garden="月影双径" data-caption="月光下, 两条小路悄然分岔" class="chapter lab-page" aria-labelledby="doors-title">
+      <div class="sheet">
+        <header class="lab-heading">
+          <p class="lab-label" lang="en">01 / TWO DIFFERENT DOORS</p>
+          <h2 id="doors-title"><span>同一间实验室，</span>两个<em>不同</em>的出口<i>.</i></h2>
+        </header>
+        <p class="doors-lead">漂亮的作品与离谱的事故，<br>都有属于自己的地方。</p>
+        <div class="door-ribbons">
+          <a class="door-ribbon opus-ribbon" href="https://opus.shalr.asia/" target="_blank" rel="noopener">
+            <span class="ribbon-copy"><strong lang="en">opus.</strong><span><small lang="en">01 / THE THINGS WE MADE</small>认真创造的作品，在这里闪闪发光</span></span>
+          </a>
+          <a class="door-ribbon error-ribbon" href="https://error.shalr.asia/" target="_blank" rel="noopener">
+            <span class="ribbon-copy"><strong lang="en">error.</strong><span><small lang="en">02 / THE THINGS THAT WENT WRONG</small>本不该出错的事，偏偏很有收藏价值。</span></span>
+          </a>
+        </div>
+        <img class="doors-art" src="assets/doors-art.svg" alt="" loading="lazy">
+        <p class="doors-note">一个放成品，一个放事故。至于中间那些乱七八糟的过程，就留在这间实验室里吧。</p>
+      </div>
+    </section>
+
+    <section id="about" tabindex="-1" data-garden="雾隐苔径" data-caption="穿过薄雾, 寻找花园的起源" class="chapter lab-page" aria-labelledby="about-title">
+      <div class="sheet">
+        <header class="lab-heading">
+          <p class="lab-label" lang="en">02 / A LITTLE INTRODUCTION</p>
+          <h2 id="about-title"><span>这里不太像</span>一间<em>正经</em>实验室<i>.</i></h2>
+        </header>
+        <div class="intro-copy">
+          <p class="lab-deck">起初，只是想玩玩奇怪的东西。<br>后来，玩着玩着就有了一间实验室。</p>
+          <p>想做什么，就试着把它做出来。</p>
+          <p>可以是一个微型操作系统、一段循环动画，<br>可以是一些可供偷懒的MCP，<br>也可以是从旧设备里拆出来的古怪零件的新用途。</p>
+          <p class="intro-footnote">我们喜欢好看的结果，也不准备藏起一地零件的过程。</p>
+          <p class="intro-signoff" lang="en">From curiosity, with care.</p>
+        </div>
+        <img class="intro-art" src="assets/intro-art.svg" alt="" loading="lazy">
+        <p class="intro-caption">一些想法是计划好的，更多不是。</p>
+        <div class="intro-rule" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="experiments" tabindex="-1" data-garden="萤火苗圃" data-caption="奇怪的灵感在微光中生长" class="chapter lab-page" aria-labelledby="experiments-title">
+      <div class="sheet">
+        <header class="lab-heading">
+          <p class="lab-label" lang="en">03 / EXPERIMENT LOG</p>
+          <h2 id="experiments-title"><span>一些</span>好玩的东西<i>.</i></h2>
+        </header>
+        <p class="log-lead">进展不总是直线。</p>
+        <img class="log-art" src="assets/log-art.svg" alt="" loading="lazy">
+        <ol class="log-list" role="list">
+          <li>
+            <img src="assets/experiment-1.svg" alt="" loading="lazy">
+            <div><h3 lang="en">shalrOS-MicroARM</h3><p>随机夺舍一个小Linux板子，把它变成自己的实验系统</p></div>
+            <small>系统 / 逆向</small>
+          </li>
+          <li>
+            <img src="assets/experiment-2.svg" alt="" loading="lazy">
+            <div><h3 lang="en">shalr’s Code Videos</h3><p>让工具、动画与想象力不停转圈</p></div>
+            <small>动画 / 交互</small>
+          </li>
+          <li>
+            <img src="assets/experiment-3.svg" alt="" loading="lazy">
+            <div><h3 lang="en">Agents Auto</h3><p>试图让ai给自己打工</p></div>
+            <small>创作 / 工具</small>
+          </li>
+          <li>
+            <img src="assets/experiment-4.svg" alt="" loading="lazy">
+            <div><h3>硬件奇想</h3><p>旧耳机、传感器和来路不明的小玩意</p></div>
+            <small>硬件 / 拆解</small>
+          </li>
+        </ol>
+        <p class="log-note">这是实验笔记，不是更新日程表。发生了什么新鲜事，就从这里长出来。</p>
+      </div>
+    </section>
+
+    <section id="open" tabindex="-1" data-garden="无篱花野" data-caption="没有围墙, 花与种子随风远行" class="chapter lab-page" aria-labelledby="open-title">
+      <div class="sheet">
+        <header class="lab-heading">
+          <p class="lab-label" lang="en">04 / OPEN BY NATURE</p>
+          <h2 id="open-title"><span>好想法不该</span>被锁在<em>抽屉</em>里<i>.</i></h2>
+        </header>
+        <img class="open-art" src="assets/open-art.svg" alt="" loading="lazy">
+        <div class="open-rule" aria-hidden="true"></div>
+        <p class="open-caption">让奇思妙想自由生长，让知识与善意传递。</p>
+        <div class="open-copy">
+          <p class="lab-deck">我们愿意分享做过的实验、走过的弯路，<br>和能复用的工具。</p>
+          <p>因为一个想法能帮助到别人，才算真正走出了这间屋子。</p>
+          <ol class="principles" role="list">
+            <li><h3>为好奇心动手</h3><p>从「要不试试」开始，认真解决那些看起来没有必要的问题。</p></li>
+            <li><h3>为需要的人留下路标</h3><p>尽可能公开过程、经验与源码，让后来的人少绕一点弯。</p></li>
+            <li>
+              <h3>自由分享，尊重原创</h3>
+              <p>欢迎学习、引用与再创作。用于盈利时，请明确说明来源，<br>或保留醒目的原作者署名或项目链接。</p>
+              <a class="lab-github" href="https://github.com/yyshalr" target="_blank" rel="noopener">GitHub: https://github.com/yyshalr</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section id="end" tabindex="-1" data-garden="The End" data-caption="这里就留一点想象力吧" class="chapter chapter-end" aria-labelledby="end-title">
+      <div class="sheet">
+        <p class="end-kicker" lang="en">The lab is always a little unfinished</p>
+        <img class="end-orbit" src="assets/end-orbit.svg" width="293" height="262" alt="" loading="lazy">
+        <img class="end-plane" src="assets/end-plane.svg" width="449" height="229" alt="" loading="lazy">
+        <h2 id="end-title" class="end-title">
+          <span>世界已经够循规蹈矩了</span>
+          <strong>这里就留一点想象力吧</strong>
+        </h2>
+        <a class="garden-button end-return" href="#home">回到实验室门口</a>
+        <footer class="garden-footer">
+          <div class="footer-brand">
+            <p>奇思妙想实验室</p>
+            <small>好奇心不打烊，但偶尔也需要吃块蛋糕。</small>
+          </div>
+          <div class="footer-details">
+            <nav aria-label="实验室站点">
+              <a href="https://opus.shalr.asia/" target="_blank" rel="noopener">opus <span aria-hidden="true">↗</span></a>
+              <a href="https://error.shalr.asia/" target="_blank" rel="noopener">error <span aria-hidden="true">↗</span></a>
+            </nav>
+            <small lang="en">Made with curiosity · © 2026</small>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
