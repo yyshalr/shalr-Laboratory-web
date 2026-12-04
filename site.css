@@ -47,6 +47,39 @@ a:focus-visible, button:focus-visible { outline: 2px solid #7b543c; outline-offs
 .top-links { display: flex; align-items: center; gap: clamp(11px,1.15vw,17px); padding-top: clamp(5px,.56vw,8px); color: var(--muted); }
 .top-links a { display: grid; align-content: center; min-height: 38px; text-decoration: none; white-space: nowrap; font-size: clamp(13px,1.11vw,16px); letter-spacing: .04em; font-weight: 500; }
 .top-links a:hover, .top-links a[aria-current] { text-decoration: underline; text-decoration-color: #8ba18d; text-underline-offset: .4em; color: var(--ink); }
+.top-links a > [aria-hidden] { display: none; }
+/* Hover fill and rolling labels adapted from React Bits Pill Nav. See licenses/react-bits.txt. */
+@media (prefers-reduced-motion: no-preference) {
+  .top-links a {
+    position: relative;
+    overflow-y: clip;
+    --roll-ease: cubic-bezier(.22, 1, .36, 1);
+  }
+  .top-links a::before {
+    content: "";
+    position: absolute;
+    inset: 4px -5px;
+    pointer-events: none;
+    border-radius: 999px;
+    background: var(--ink);
+    clip-path: circle(0% at 50% 100%);
+    transition: clip-path .45s var(--roll-ease);
+  }
+  .top-links a > span {
+    position: relative;
+    grid-area: 1 / 1;
+    transition: transform .4s var(--roll-ease);
+  }
+  .top-links a > [aria-hidden] {
+    display: block;
+    color: var(--paper);
+    transform: translateY(38px);
+  }
+  .top-links a:is(:hover, :focus-visible) { text-decoration: none; }
+  .top-links a:is(:hover, :focus-visible)::before { clip-path: circle(110% at 50% 100%); }
+  .top-links a:is(:hover, :focus-visible) > :first-child { transform: translateY(-38px); }
+  .top-links a:is(:hover, :focus-visible) > [aria-hidden] { transform: none; }
+}
 .location { position: relative; justify-self: end; display: flex; align-items: center; gap: 4px; padding-top: clamp(6px,.83vw,12px); text-align: right; white-space: nowrap; }
 .location-label { font-size: clamp(11px,.97vw,14px); color: #708276; line-height: 1.05; letter-spacing: .07em; }
 .location-label small { display: block; font-family: var(--serif); font-size: 7px; letter-spacing: .12em; }
