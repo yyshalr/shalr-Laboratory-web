@@ -72,9 +72,9 @@ shalr-Laboratory-web/
 ├── tests/
 │   ├── navigation.cjs              # 桌面/移动端章节滚动、顶栏同步、侧栏动效与外链回归测试
 │   └── hero-motion.cjs             # 首屏插画动/静偏好切换与加号间歇转动回归测试
-├── 奇思妙想实验室beta.ai           # Adobe Illustrator 原创设计源文件
 ├── 设计稿/                         # 原始导出画板与视觉对照图（PNG / SVG / 压缩备份）
 │   └── ciallo/                     # 按页次与组件拆分的画板对照 PNG
+│   └──奇思妙想实验室beta.ai         # Adobe Illustrator 原创设计源文件
 ├── 当前进度.md                     # 开发记录、回归验证结果与验收清单
 ├── .gitignore                      # 忽略系统缓存文件（如 .DS_Store）
 ├── LICENSE                         # MIT 开源许可证
