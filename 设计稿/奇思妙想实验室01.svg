@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 817.74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e9a898;
+      }
+
+      .cls-2 {
+        letter-spacing: .11em;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19 {
+        isolation: isolate;
+      }
+
+      .cls-2, .cls-20, .cls-21, .cls-18 {
+        fill: #273b32;
+      }
+
+      .cls-2, .cls-11, .cls-13, .cls-14 {
+        font-size: 16px;
+      }
+
+      .cls-2, .cls-11, .cls-13, .cls-22, .cls-17 {
+        font-family: SourceHanSansSC-Medium-GBpc-EUC-H, 'Source Han Sans SC';
+        font-weight: 500;
+      }
+
+      .cls-3 {
+        font-size: 19px;
+      }
+
+      .cls-3, .cls-4 {
+        font-family: STSongti-SC-Regular, 'Songti SC';
+      }
+
+      .cls-3, .cls-19 {
+        fill: #f8fcf6;
+      }
+
+      .cls-23 {
+        fill: rgba(186, 208, 184, .25);
+      }
+
+      .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-12, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-15, .cls-46, .cls-47, .cls-48 {
+        stroke-linecap: round;
+      }
+
+      .cls-23, .cls-24, .cls-25, .cls-26, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-12, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-15, .cls-46, .cls-47 {
+        stroke-linejoin: round;
+      }
+
+      .cls-23, .cls-28, .cls-44, .cls-46 {
+        stroke-width: 2px;
+      }
+
+      .cls-23, .cls-28, .cls-44, .cls-47 {
+        stroke: #688f74;
+      }
+
+      .cls-4, .cls-9 {
+        fill: #677d6d;
+      }
+
+      .cls-4, .cls-19 {
+        font-size: 13px;
+      }
+
+      .cls-24 {
+        stroke: #cf9a86;
+        stroke-width: 1.65px;
+      }
+
+      .cls-24, .cls-25, .cls-26, .cls-49, .cls-27, .cls-29, .cls-30, .cls-31, .cls-32, .cls-35, .cls-37, .cls-12, .cls-41, .cls-43, .cls-50, .cls-45, .cls-15, .cls-46, .cls-47, .cls-48 {
+        fill: none;
+      }
+
+      .cls-51 {
+        fill: #fefdfa;
+      }
+
+      .cls-52 {
+        fill: #fbf7ee;
+        stroke: #d4b99a;
+        stroke-width: 1.6px;
+      }
+
+      .cls-52, .cls-27 {
+        stroke-miterlimit: 4;
+      }
+
+      .cls-53 {
+        fill: #fffefa;
+        stroke: #a3b89d;
+        stroke-width: 1.6px;
+      }
+
+      .cls-53, .cls-48 {
+        stroke-miterlimit: 4;
+      }
+
+      .cls-25 {
+        stroke-dasharray: 2 9;
+      }
+
+      .cls-25, .cls-26 {
+        stroke: #a8c1ac;
+      }
+
+      .cls-25, .cls-26, .cls-29, .cls-35 {
+        stroke-width: 1.6px;
+      }
+
+      .cls-5 {
+        fill: #d59077;
+        font-family: STSongti-SC-Bold, 'Songti SC';
+        font-size: 74.01px;
+        letter-spacing: -.07em;
+      }
+
+      .cls-5, .cls-54, .cls-6, .cls-55, .cls-56, .cls-14 {
+        font-weight: 700;
+      }
+
+      .cls-54 {
+        font-size: 12.82px;
+        letter-spacing: .21em;
+      }
+
+      .cls-54, .cls-6, .cls-55, .cls-56, .cls-14 {
+        fill: #739077;
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+      }
+
+      .cls-26 {
+        stroke-dasharray: 2 10;
+      }
+
+      .cls-6 {
+        letter-spacing: .21em;
+      }
+
+      .cls-6, .cls-7, .cls-55, .cls-56, .cls-9, .cls-16 {
+        font-size: 9.88px;
+      }
+
+      .cls-49 {
+        stroke: #263a31;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        fill: #8d9990;
+      }
+
+      .cls-7, .cls-9, .cls-10, .cls-16, .cls-18, .cls-19 {
+        font-family: SourceHanSansSC-Regular-GBpc-EUC-H, 'Source Han Sans SC';
+      }
+
+      .cls-57 {
+        fill: rgba(255, 248, 232, .72);
+      }
+
+      .cls-58 {
+        fill: #71997c;
+      }
+
+      .cls-27 {
+        stroke: #c3b29c;
+        stroke-width: 1.7px;
+      }
+
+      .cls-28 {
+        fill: rgba(217, 228, 215, .31);
+      }
+
+      .cls-29 {
+        stroke: #dd9b82;
+      }
+
+      .cls-30 {
+        stroke: #e5a47d;
+        stroke-width: 2.3px;
+      }
+
+      .cls-59, .cls-55 {
+        letter-spacing: .21em;
+      }
+
+      .cls-31 {
+        stroke: #476d55;
+        stroke-width: 2.1px;
+      }
+
+      .cls-60 {
+        letter-spacing: .15em;
+      }
+
+      .cls-32 {
+        stroke: #819e85;
+      }
+
+      .cls-32, .cls-34 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-61 {
+        fill: #d4aa85;
+      }
+
+      .cls-10 {
+        fill: #b3bcb5;
+        font-size: 5.76px;
+      }
+
+      .cls-21 {
+        font-size: 68px;
+        letter-spacing: .07em;
+      }
+
+      .cls-33 {
+        fill: #e8eee3;
+        stroke: #81a58d;
+        stroke-width: 1.7px;
+      }
+
+      .cls-34 {
+        fill: rgba(180, 207, 186, .53);
+      }
+
+      .cls-34, .cls-38 {
+        stroke: #829f87;
+      }
+
+      .cls-62 {
+        fill: #8eac8e;
+      }
+
+      .cls-35 {
+        stroke: #7f9e88;
+      }
+
+      .cls-36 {
+        fill: rgba(243, 244, 235, .75);
+        stroke: #a6beaa;
+        stroke-width: 1.25px;
+      }
+
+      .cls-37 {
+        stroke: #82a48c;
+        stroke-width: 1.7px;
+      }
+
+      .cls-63 {
+        fill: #c4d0c3;
+      }
+
+      .cls-64 {
+        fill: #dd9b82;
+      }
+
+      .cls-11 {
+        fill: #627267;
+        letter-spacing: .05em;
+      }
+
+      .cls-65 {
+        fill: #ce986f;
+      }
+
+      .cls-66 {
+        fill: #41564c;
+        font-size: 42px;
+        letter-spacing: .07em;
+      }
+
+      .cls-67 {
+        letter-spacing: -.41em;
+      }
+
+      .cls-68 {
+        fill: #b6c5b3;
+      }
+
+      .cls-69 {
+        letter-spacing: -.37em;
+      }
+
+      .cls-70 {
+        fill: url(#_未命名的渐变_49);
+      }
+
+      .cls-38 {
+        fill: rgba(221, 231, 213, .46);
+      }
+
+      .cls-38, .cls-41, .cls-47 {
+        stroke-width: 1.4px;
+      }
+
+      .cls-39 {
+        fill: #a7c4ac;
+        stroke: #729b7d;
+        stroke-width: 1.3px;
+      }
+
+      .cls-40 {
+        fill: rgba(175, 200, 179, .24);
+        stroke: #819d87;
+        stroke-width: 1.1px;
+      }
+
+      .cls-12 {
+        opacity: .55;
+        stroke: #97b29b;
+        stroke-width: 1.2px;
+      }
+
+      .cls-71 {
+        letter-spacing: -.42em;
+      }
+
+      .cls-72 {
+        letter-spacing: -.45em;
+      }
+
+      .cls-41 {
+        stroke: #e2a47d;
+      }
+
+      .cls-42 {
+        fill: #f1c49d;
+        stroke: #d89b77;
+      }
+
+      .cls-42, .cls-43 {
+        stroke-width: 1.8px;
+      }
+
+      .cls-73 {
+        letter-spacing: -.13em;
+      }
+
+      .cls-43 {
+        stroke: #89a68d;
+      }
+
+      .cls-44 {
+        fill: rgba(230, 235, 217, .35);
+      }
+
+      .cls-13 {
+        fill: #617168;
+      }
+
+      .cls-50 {
+        stroke: #a7c1a5;
+      }
+
+      .cls-14 {
+        letter-spacing: .21em;
+      }
+
+      .cls-45 {
+        stroke: #7fa489;
+        stroke-width: 1.9px;
+      }
+
+      .cls-74 {
+        fill: #9eb39a;
+      }
+
+      .cls-75 {
+        fill: #d9866e;
+      }
+
+      .cls-15 {
+        opacity: .72;
+        stroke: #fff8eb;
+        stroke-width: 3px;
+      }
+
+      .cls-76 {
+        letter-spacing: .1em;
+      }
+
+      .cls-77 {
+        letter-spacing: .1em;
+      }
+
+      .cls-78 {
+        letter-spacing: .09em;
+      }
+
+      .cls-79 {
+        fill: #58745d;
+      }
+
+      .cls-80 {
+        letter-spacing: .09em;
+      }
+
+      .cls-81 {
+        letter-spacing: .07em;
+      }
+
+      .cls-82 {
+        letter-spacing: .08em;
+      }
+
+      .cls-46 {
+        stroke: #e7a46e;
+      }
+
+      .cls-83 {
+        letter-spacing: .06em;
+      }
+
+      .cls-16 {
+        fill: #9b9d8e;
+      }
+
+      .cls-84 {
+        fill: rgba(185, 202, 184, .17);
+      }
+
+      .cls-85 {
+        letter-spacing: .12em;
+      }
+
+      .cls-86 {
+        letter-spacing: .12em;
+      }
+
+      .cls-87 {
+        letter-spacing: .12em;
+      }
+
+      .cls-22 {
+        fill: #99a39c;
+        font-size: 9.82px;
+        letter-spacing: .05em;
+      }
+
+      .cls-88 {
+        letter-spacing: .1em;
+      }
+
+      .cls-89 {
+        letter-spacing: .11em;
+      }
+
+      .cls-48 {
+        stroke: #e8a77f;
+        stroke-width: 2.8px;
+      }
+
+      .cls-18 {
+        font-size: 12px;
+        letter-spacing: .08em;
+      }
+    </style>
+    <linearGradient id="_未命名的渐变_49" data-name="未命名的渐变 49" x1="720" y1="73.6" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#faf9f5" stop-opacity="0"/>
+      <stop offset="1" stop-color="#faf9f5"/>
+    </linearGradient>
+  </defs>
+  <g id="_图层_1" data-name="图层 1">
+    <rect class="cls-51" x="0" width="1440" height="810"/>
+    <rect class="cls-20" x="112.19" y="498.17" width="196" height="50" rx="25" ry="25"/>
+    <path class="cls-63" d="M337.19,544.17h89v1h-89V544.17Z"/>
+    <g id="_简介" data-name="简介">
+      <text class="cls-13" transform="translate(112.27 418.42)"><tspan class="cls-78" x="0" y="0">没有标准答案的实验</tspan><tspan class="cls-77" x="156.38" y="0">室</tspan><tspan class="cls-71" x="173.94" y="0">。</tspan></text>
+      <text class="cls-13" transform="translate(112.27 452.42)"><tspan class="cls-78" x="0" y="0">写代</tspan><tspan class="cls-82" x="34.75" y="0">码</tspan><tspan class="cls-67" x="51.98" y="0">、</tspan><tspan class="cls-78" x="61.5" y="0">画动</tspan><tspan class="cls-82" x="96.26" y="0">画</tspan><tspan class="cls-67" x="113.49" y="0">、</tspan><tspan class="cls-78" x="123.01" y="0">拆开小东西, </tspan><tspan class="cls-78" x="0" y="23.2">收藏每一次跑偏的灵</tspan><tspan class="cls-77" x="156.38" y="23.2">感</tspan><tspan class="cls-71" x="173.94" y="23.2">。</tspan></text>
+    </g>
+    <text class="cls-19" transform="translate(135.27 527.82)"><tspan x="0" y="0">看看正在折腾什么</tspan></text>
+    <text class="cls-3" transform="translate(268.29 531.17)"><tspan x="0" y="0">↗</tspan></text>
+    <text class="cls-9" transform="translate(337.3 531.82)"><tspan x="0" y="0">先认识一下</tspan></text>
+    <text class="cls-4" transform="translate(413.32 532.17)"><tspan x="0" y="0">↓</tspan></text>
+    <text class="cls-16" transform="translate(130.05 608.47)"><tspan class="cls-83" x="0" y="0" xml:space="preserve"> 不保证每次成功, 但保证每次都很有意</tspan><tspan class="cls-81" x="176.52" y="0">思</tspan><tspan class="cls-72" x="187.1" y="0">。</tspan></text>
+    <g id="_标题" data-name="标题">
+      <path class="cls-62" d="M122.69,169.94c0,.46-.09.91-.26,1.33s-.44.81-.76,1.14-.71.58-1.14.76-.87.27-1.34.27-.91-.09-1.34-.27-.8-.43-1.13-.76-.58-.71-.76-1.14-.27-.87-.27-1.33.09-.92.27-1.34.43-.81.76-1.14.71-.58,1.13-.76.88-.26,1.34-.26.91.08,1.34.26.81.43,1.14.76.58.71.76,1.14S122.69,169.47,122.69,169.94Z"/>
+      <path class="cls-50" d="M126.19,169.94c0,.45-.04.91-.13,1.36-.09.45-.23.89-.4,1.31-.18.43-.39.83-.65,1.22-.26.38-.54.73-.87,1.05-.32.33-.68.62-1.06.87-.38.26-.78.48-1.21.65-.42.18-.86.31-1.31.4-.45.09-.91.14-1.37.14s-.91-.05-1.36-.14c-.46-.09-.89-.22-1.31-.4-.43-.17-.83-.39-1.22-.65-.38-.25-.73-.54-1.06-.87-.32-.32-.61-.67-.87-1.05-.26-.39-.47-.79-.65-1.22-.17-.42-.3-.86-.39-1.31-.09-.45-.14-.91-.14-1.36s.05-.92.14-1.37c.09-.45.22-.89.39-1.31.18-.43.39-.83.65-1.21.26-.39.55-.74.87-1.06.33-.33.68-.62,1.06-.88.39-.25.79-.47,1.22-.64.42-.17.85-.31,1.31-.4.45-.09.9-.13,1.36-.13s.92.04,1.37.13c.45.09.89.23,1.31.4.43.17.83.39,1.21.64.38.26.74.55,1.06.88.33.32.61.67.87,1.06.26.38.47.78.65,1.21.17.42.31.86.4,1.31C126.15,169.02,126.19,169.48,126.19,169.94Z"/>
+      <text class="cls-6" transform="translate(133.77 171.44)"><tspan x="0" y="0">INDEPENDENT LITTLE LAB · OPEN TO CURIOSITY</tspan></text>
+      <text class="cls-17" transform="translate(112.27 236.83)"><tspan class="cls-66"><tspan x="0" y="0">把奇怪的想法</tspan></tspan><tspan class="cls-21"><tspan x="0" y="90.06">认真地玩下去</tspan></tspan></text>
+      <text class="cls-5" transform="translate(550.94 335.5)"><tspan x="0" y="0">.</tspan></text>
+      <line class="cls-49" x1="112.19" y1="360.8" x2="496.43" y2="360.8"/>
+    </g>
+    <path class="cls-61" d="M124,604.15c-.15-.45-.63-.7-1.08-.55-1.24.39-2.78.6-4.34.63q.7-.67,1.47-1.28c.63-.49,1.29-.97,2.04-1.35.62-.3.62-1.22,0-1.53-.42-.21-.94-.04-1.15.38-.61,1.15-1.55,2.38-2.63,3.51.02-.64.06-1.29.14-1.94.09-.8.23-1.6.49-2.4.22-.65-.43-1.31-1.09-1.08-.45.15-.69.63-.54,1.08.38,1.24.59,2.78.63,4.34q-.67-.7-1.28-1.47c-.5-.63-.97-1.29-1.35-2.04-.3-.62-1.23-.62-1.53,0-.22.42-.05.94.37,1.15,1.16.61,2.4,1.55,3.53,2.63-1.57-.03-3.11-.24-4.35-.63-.66-.23-1.32.43-1.09,1.09.15.45.64.69,1.09.54.8-.26,1.6-.4,2.39-.49.65-.08,1.3-.12,1.95-.13-1.12,1.08-2.36,2.02-3.52,2.62-.62.3-.63,1.24,0,1.54.43.21.95.04,1.16-.39.38-.75.85-1.41,1.34-2.04q.61-.77,1.29-1.47c-.03,1.56-.24,3.1-.63,4.34-.23.66.42,1.32,1.08,1.09.46-.15.7-.64.55-1.09-.46-1.42-.6-2.87-.63-4.34,1.09,1.13,2.03,2.36,2.63,3.51.3.63,1.23.64,1.53,0,.22-.42.04-.94-.38-1.15-.75-.38-1.41-.85-2.05-1.34q-.76-.61-1.46-1.28.97.02,1.94.13c.8.1,1.6.23,2.4.49C123.57,605.46,124.23,604.81,124,604.15Z"/>
+    <g>
+      <g id="_01-实验场域-轨道" data-name="01-实验场域-轨道">
+        <path class="cls-26" d="M862.67,400c4.35-113.18,97.51-198.5,209.81-195.89,114.92,2.61,201.11,94.9,195.89,208.08-4.35,100.98-75.74,179.34-178.47,184.56"/>
+        <path class="cls-25" d="M882.69,467.9c29.6,78.36,97.51,127.11,181.96,130.59"/>
+        <path class="cls-45" d="M967.14,218.04c33.95-18.28,68.78-25.25,103.6-23.51"/>
+        <path class="cls-30" d="M1252.7,466.16c-8.71,30.47-24.38,53.11-47.01,70.52"/>
+        <ellipse class="cls-37" cx="1065.52" cy="396.51" rx="226.36" ry="89.67" transform="translate(-69.37 328.85) rotate(-17)"/>
+        <circle class="cls-33" cx="863.54" cy="463.55" r="6.96"/>
+        <circle class="cls-39" cx="1267.5" cy="334.7" r="4.61"/>
+      </g>
+      <g id="_02-几何实验主体" data-name="02-几何实验主体">
+        <ellipse class="cls-84" cx="1061.17" cy="542.78" rx="107.08" ry="13.06"/>
+        <path class="cls-12" d="M981.94,543.65q83.58-13.93,163.67,0"/>
+        <path class="cls-28" d="M968.88,318.16l105.35-54.85,107.95,51.37-107.08,57.46L968.88,318.16Z"/>
+        <path class="cls-44" d="M968.88,318.16l106.22,53.98v127.11l-106.22-53.98V318.16Z"/>
+        <path class="cls-23" d="M1075.1,372.14l107.08-57.46v126.23l-107.08,58.34V372.14Z"/>
+        <path class="cls-47" d="M1074.23,263.31v46.14M968.88,318.16l48.76,23.51M1182.18,440.91l-40.05,20.9"/>
+        <path class="cls-31" d="M1075.1,372.14v127.11"/>
+        <path class="cls-32" d="M1074.23,263.31v-35.69M1075.1,499.25v32.21"/>
+        <circle class="cls-58" cx="1074.23" cy="225.01" r="3.48"/>
+        <circle class="cls-58" cx="1075.1" cy="535.81" r="3.48"/>
+        <path class="cls-34" d="M932.32,374.75l37.43-21.77v114.05l-37.43,16.54V374.75Z"/>
+        <path class="cls-38" d="M1184.79,350.37l43.53,20.03v88.8l-43.53-22.64V350.37Z"/>
+        <path class="cls-36" d="M998.48,257.59l47.02-24.37v112.3l-47.02,21.77V257.59Z"/>
+        <path class="cls-40" d="M1128.64,309.45l45.27,22.64v110.57l-45.27-20.9V309.45Z"/>
+        <circle class="cls-42" cx="1077.46" cy="387.47" r="42.54"/>
+        <path class="cls-15" d="M1050.72,362.56c8.7-7.83,19.15-11.32,30.47-10.45"/>
+        <path class="cls-41" d="M1083.96,425.21c10.24-2.71,17.55-8.65,22.18-15.2"/>
+        <circle class="cls-57" cx="1077.71" cy="386.07" r="6.96"/>
+        <circle class="cls-65" cx="1074.23" cy="384.33" r="2.44"/>
+      </g>
+      <g id="_03-左侧实验便签" data-name="03-左侧实验便签">
+        <rect class="cls-52" x="767.91" y="301.68" width="157.58" height="71.39" rx="7" ry="7" transform="translate(-42.35 136.61) rotate(-9)"/>
+        <path class="cls-27" d="M780.87,336.34l122.97-19.48M782.92,349.24l99.74-15.8M784.96,362.14l79.97-12.67"/>
+        <circle class="cls-1" cx="902.97" cy="300.25" r="4.35"/>
+      </g>
+      <g class="cls-8">
+        <text class="cls-54" transform="translate(764.31 306.95) rotate(-9) scale(.77 1)"><tspan x="0" y="0">Sudden inspiration</tspan></text>
+      </g>
+      <g>
+        <g class="cls-8">
+          <text class="cls-56" transform="translate(1252.6985 259.4797)"><tspan class="cls-59" x="0" y="0">N</tspan><tspan class="cls-73" x="8.03" y="0">O</tspan><tspan class="cls-59" x="12.71" y="0">.001</tspan></text>
+        </g>
+        <g class="cls-8">
+          <text class="cls-54" transform="translate(1174.7627 274.2813) scale(.7704 1)"><tspan x="0" y="0">shalr Assembled</tspan></text>
+        </g>
+      </g>
+      <g id="_05-右下观察卡" data-name="05-右下观察卡">
+        <rect class="cls-53" x="1202.72" y="445.08" width="80.97" height="142.78" rx="7" ry="7" transform="translate(558.7368 1675.6952) rotate(-82)"/>
+        <g class="cls-8">
+          <text class="cls-55" transform="translate(1187.8019 491.5419) rotate(8)"><tspan x="0" y="0">FIELD NOTE #01</tspan></text>
+        </g>
+        <path class="cls-48" d="M1187.13,521.34c18.67-20.24,25.65,17.67,44.58,1.87,18.18-16.79,29.96,18.27,59.1,4.79"/>
+      </g>
+      <g id="_06-装饰标记" data-name="06-装饰标记">
+        <circle class="cls-29" cx="873.54" cy="219.17" r="6.09"/>
+        <circle class="cls-64" cx="873.54" cy="219.17" r="1.92"/>
+        <path class="cls-46" d="M1198.27,206.98v14.8M1191.31,213.95h14.8"/>
+        <path class="cls-24" d="M905.75,457.72h13.93M912.71,450.75v13.93"/>
+        <path class="cls-43" d="M1206.11,563.06l14.8-3.48M1210.46,555.22l6.96,11.32"/>
+        <path class="cls-35" d="M936.22,254.87h14.8v13.06"/>
+        <path class="cls-35" d="M1181.73,424.63v11.32h-12.19"/>
+      </g>
+    </g>
+    <g id="_07-可编辑底部标注" data-name="07-可编辑底部标注">
+      <text class="cls-14" transform="translate(962.98 653.41)"><tspan x="0" y="0">UNFINISHED IDEA</tspan></text>
+    </g>
+  </g>
+  <g id="_导航栏" data-name="导航栏">
+    <g id="_导航栏-2" data-name="导航栏">
+      <rect class="cls-70" x="0" y="0" width="1440" height="73.6"/>
+      <g>
+        <path class="cls-79" d="M127.71,15.35c3.27,6.36,7.02,9.14,11.56,11.14-4.33,2.37-7.87,6.32-11.21,12.44-3.05-6.2-6.94-10.42-11.79-12.75C120.73,23.58,124.34,20.16,127.71,15.35H127.71ZM127.96,11.98c-3.88,6.2-8.34,11.06-15.77,14.44,7.02,1.91,12.13,7.35,15.77,16.35,4.29-8.92,8.91-14.2,15.68-16.35C136.95,24.03,132.17,21.81,127.96,11.98H127.96Z"/>
+        <path class="cls-75" d="M143.64,11.12c0,.47-.1.93-.28,1.36-.18.44-.43.82-.77,1.15s-.71.59-1.15.77c-.43.18-.88.27-1.36.27s-.92-.09-1.35-.27c-.44-.18-.82-.43-1.15-.77s-.59-.71-.77-1.15c-.18-.43-.27-.89-.27-1.36s.09-.92.27-1.36c.18-.43.44-.81.77-1.15s.71-.58,1.15-.76c.43-.18.88-.27,1.35-.27s.93.09,1.36.27c.44.18.82.43,1.15.76s.59.72.77,1.15C143.54,10.2,143.64,10.66,143.64,11.12Z"/>
+        <path class="cls-74" d="M119.28,37.88c0,.29-.06.57-.17.85-.11.27-.27.51-.48.71-.21.21-.44.37-.71.48-.27.11-.56.16-.85.16s-.58-.05-.85-.16c-.27-.11-.5-.27-.71-.48-.21-.2-.37-.44-.48-.71-.11-.28-.17-.56-.17-.85s.06-.58.17-.85c.11-.27.27-.5.48-.71s.44-.37.71-.48c.27-.11.56-.17.85-.17s.58.06.85.17c.27.11.5.27.71.48s.37.44.48.71C119.22,37.3,119.28,37.58,119.28,37.88Z"/>
+        <text class="cls-2" transform="translate(161.07 25.68)"><tspan x="0" y="0">奇思妙想实验室</tspan></text>
+        <text class="cls-7" transform="translate(161.07 42.68)"><tspan class="cls-85" x="0" y="0">shalr</tspan><tspan class="cls-76" x="28.75" y="0">&apos;</tspan><tspan class="cls-85" x="32.47" y="0">s li</tspan><tspan class="cls-76" x="49.57" y="0">t</tspan><tspan class="cls-87" x="54.26" y="0">tle labo</tspan><tspan class="cls-80" x="98.42" y="0">r</tspan><tspan class="cls-88" x="103.18" y="0">at</tspan><tspan class="cls-85" x="114.54" y="0">o</tspan><tspan class="cls-60" x="121.71" y="0">r</tspan><tspan class="cls-85" x="127.02" y="0">y</tspan></text>
+        <text class="cls-18" transform="translate(1261.5999 32.5303)"><tspan x="0" y="0">开始逛逛</tspan></text>
+        <g>
+          <text class="cls-11" transform="translate(562.18 34.06)"><tspan x="0" y="0">关于这里</tspan></text>
+          <text class="cls-11" transform="translate(645.21 34.06)"><tspan x="0" y="0">实验记录</tspan></text>
+          <text class="cls-11" transform="translate(728.24 34.06)"><tspan x="0" y="0">两个出口</tspan></text>
+          <text class="cls-11" transform="translate(811.28 34.06)"><tspan x="0" y="0">开放理念</tspan></text>
+        </g>
+        <path class="cls-68" d="M1312.41,12.98c7.94,0,14.39,6.46,14.39,14.39s-6.45,14.4-14.39,14.4h-50.74c-7.94,0-14.39-6.46-14.39-14.4s6.45-14.39,14.39-14.39H1312.41ZM1312.41,11.98h-50.74c-8.5,0-15.39,6.89-15.39,15.39h0c0,8.51,6.89,15.4,15.39,15.4h50.74c8.5,0,15.39-6.89,15.39-15.4h0C1327.8,18.87,1320.91,11.98,1312.41,11.98H1312.41Z"/>
+      </g>
+      <g class="cls-8">
+        <text class="cls-22" transform="translate(1203.2049 34.9019)"><tspan x="0" y="0">当前位于</tspan></text>
+      </g>
+      <text class="cls-10" transform="translate(1204.3123 42.8076)"><tspan class="cls-86" x="0" y="0">thi</tspan><tspan class="cls-89" x="9.32" y="0">s</tspan><tspan class="cls-69" x="12.65" y="0">’</tspan><tspan class="cls-86" x="16.27" y="0">s the ...</tspan></text>
+    </g>
+  </g>
+</svg>
