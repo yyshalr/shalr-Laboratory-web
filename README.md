@@ -10,10 +10,8 @@
 🌐 **在线地址**：[https://www.shalr.asia/](https://www.shalr.asia/)
 
 关联站点与入口：
-- 开源仓库：[https://github.com/yyshalr/shalr-Laboratory-web](https://github.com/yyshalr/shalr-Laboratory-web)
 - 作品站（opus）：[https://opus.shalr.asia/](https://opus.shalr.asia/)
 - 事故站（error）：[https://error.shalr.asia/](https://error.shalr.asia/)
-- GitHub 主页：[https://github.com/yyshalr](https://github.com/yyshalr)
 
 ---
 
